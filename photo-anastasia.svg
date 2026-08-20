@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="avatarGradNastya" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0F5"/>
+      <stop offset="50%" stop-color="#FCE4EC"/>
+      <stop offset="100%" stop-color="#F2BAC9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="200" fill="url(#avatarGradNastya)"/>
+  <!-- Decorative Ring -->
+  <circle cx="200" cy="200" r="185" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.8"/>
+  <circle cx="200" cy="200" r="175" fill="none" stroke="#D87593" stroke-width="1.5" stroke-dasharray="8 6" stroke-opacity="0.6"/>
+  <!-- Monogram & Title -->
+  <text x="200" y="190" dominant-baseline="middle" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="78" font-weight="600" fill="#2D1D24" letter-spacing="4">А</text>
+  <text x="200" y="245" dominant-baseline="middle" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="20" font-weight="600" fill="#D87593" letter-spacing="6">АНАСТАСИЯ</text>
+  <text x="200" y="275" dominant-baseline="middle" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="13" font-weight="500" fill="#7E606B" letter-spacing="3">NAIL ARTIST</text>
+</svg>
